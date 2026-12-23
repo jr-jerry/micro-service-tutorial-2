@@ -3,6 +3,8 @@ spring:
     name: ORDER-SERVICE
 server:
   port: 8082
+  servlet:
+    context-path: /order-service
 eureka:
   instance:
     prefer-ip-address: true

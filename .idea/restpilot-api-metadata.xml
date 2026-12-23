@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="UltimateRestApiCache">
+    <cachedApis>
+      <api method="GET" url="/test" className="com.Gtech.INVENTORY_SERVICE.Controller.HealthController" methodName="getHealthStatus" moduleName="INVENTORY-SERVICE" bodyType="none" methodSignature="getHealthStatus()" />
+    </cachedApis>
+  </component>
+</project>
