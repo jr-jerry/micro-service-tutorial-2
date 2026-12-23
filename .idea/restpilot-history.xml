@@ -3,6 +3,10 @@
   <component name="UltimateRestHistory">
     <items>
       <historyItem>
+        <option name="timestamp" value="1798035295391" />
+        <request url="http://localhost:8082/order-service/test" bodyType="none" />
+      </historyItem>
+      <historyItem>
         <option name="timestamp" value="1798035151992" />
         <request url="http://localhost:8089/inventory-service/test" bodyType="none" />
       </historyItem>
