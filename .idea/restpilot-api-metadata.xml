@@ -3,6 +3,8 @@
   <component name="UltimateRestApiCache">
     <cachedApis>
       <api method="GET" url="/test" className="com.Gtech.INVENTORY_SERVICE.Controller.HealthController" methodName="getHealthStatus" moduleName="INVENTORY-SERVICE" bodyType="none" methodSignature="getHealthStatus()" />
+      <api method="GET" url="/test" className="com.Gtech.ORDER_SERVICE.Controller.HealthController" methodName="getHealthStatus" moduleName="ORDER-SERVICE" bodyType="none" methodSignature="getHealthStatus()" />
+      <api method="GET" url="/test-inventory" className="com.Gtech.ORDER_SERVICE.Controller.HealthController" methodName="getInventoryStatus" moduleName="ORDER-SERVICE" bodyType="none" methodSignature="getInventoryStatus()" />
     </cachedApis>
   </component>
 </project>

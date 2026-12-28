@@ -7,6 +7,8 @@
         <option value="$PROJECT_DIR$/EUREKA-SERVER/pom.xml" />
         <option value="$PROJECT_DIR$/ORDER-SERVICE/pom.xml" />
         <option value="$PROJECT_DIR$/INVENTORY-SERVICE/pom.xml" />
+        <option value="$USER_HOME$/Documents/Micros_Services/eureka_api_gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/api-gateway/pom.xml" />
       </list>
     </option>
   </component>

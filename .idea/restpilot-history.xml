@@ -3,6 +3,34 @@
   <component name="UltimateRestHistory">
     <items>
       <historyItem>
+        <option name="timestamp" value="1798465663998" />
+        <request url="http://localhost:8082/order-service/test" bodyType="none" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1798465643016" />
+        <request url="http://localhost:8088/inventory-service/test" bodyType="none" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1798465624161" />
+        <request url="http://localhost:8081/inventory-service/test" bodyType="none" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1798465623944" />
+        <request url="http://localhost:8081/inventory-service/test" bodyType="none" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1798465603359" />
+        <request url="http://localhost:8082/inventory-service/test" bodyType="none" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1798465599000" />
+        <request url="http://localhost:8080/inventory-service/test" bodyType="none" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1798465594103" />
+        <request url="http://localhost:8081/inventory-service/test" bodyType="none" />
+      </historyItem>
+      <historyItem>
         <option name="timestamp" value="1798035295391" />
         <request url="http://localhost:8082/order-service/test" bodyType="none" />
       </historyItem>
